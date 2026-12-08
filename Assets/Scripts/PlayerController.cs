@@ -5,7 +5,7 @@ public class PlayerController : MonoBehaviour
     public float moveSpeed = 5f;
     public float jumpForce = 7f;
 
-    public Transform groundCheck;          // 判斷地面的參考點（記得拖物件）
+    public Transform groundCheck;          // 判斷地面的參考點
     public float groundCheckRadius = 0.2f; // 地面檢查半徑
     public LayerMask groundLayer;          // 地面圖層（設定成 Ground）
 
